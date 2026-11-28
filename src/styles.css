@@ -19,3 +19,39 @@
 [dir="rtl"] .inner-cta{direction:rtl}
 [dir="rtl"] .footer-main{direction:rtl}
 @media(max-width:650px){.language-switch{margin-left:0;margin-right:auto;margin-inline-end:12px;padding:8px 10px;font-size:11px}[dir="rtl"] .hero-content{margin:0;text-align:right}[dir="rtl"] .inner-aside{border-left:0;padding-left:0}}
+
+/* Premium identity and navigation refresh */
+body{font-family:'DM Sans',Arial,sans-serif;font-size:16px;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+p{font-size:15px;line-height:1.85;letter-spacing:.005em}
+.header{height:112px;padding:0 6%;background:#fff;border-bottom:1px solid rgba(18,60,50,.08);box-shadow:0 8px 28px rgba(19,43,35,.045)}
+.brand{gap:0}.brand img{width:94px;height:94px;object-fit:contain}
+.header-actions{display:flex;align-items:center;gap:20px;margin-left:auto}
+.language-switch{margin:0;padding:10px 15px;border-radius:3px}
+.menu-toggle{display:inline-flex;align-items:center;justify-content:center;gap:11px;border:1px solid rgba(18,60,50,.18);background:#fff;color:var(--green);padding:13px 17px;min-height:48px;cursor:pointer;letter-spacing:1.8px;font-size:10px;font-weight:800;transition:all .2s ease}
+.menu-toggle:hover,.menu-toggle[aria-expanded=true]{background:var(--green);color:#fff;border-color:var(--green)}
+.menu-toggle svg{width:21px;height:21px}
+.nav{display:none;position:absolute;top:calc(100% - 1px);right:6%;left:auto;width:min(390px,88vw);padding:14px;background:#fff;border:1px solid rgba(18,60,50,.12);box-shadow:0 22px 55px rgba(12,35,28,.18);border-radius:5px;align-items:stretch;flex-direction:column;gap:0;z-index:20}
+.nav.open{display:flex;animation:menuReveal .2s ease-out}
+.nav>a{display:flex;align-items:center;justify-content:space-between;padding:15px 16px;border-bottom:1px solid #edf0eb;font-size:13px;letter-spacing:.15px;color:#263d34}
+.nav>a:last-child{border:0}.nav>a:not(.nav-cta):hover{background:#f5f7f3;color:var(--green);padding-left:21px}
+.nav .nav-cta{margin-top:8px;padding:16px;background:var(--green);color:#fff;border-radius:3px}
+@keyframes menuReveal{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+.footer{background:#fff;color:var(--ink);padding:54px 6% 22px;border-top:1px solid #e8ebe5}
+.footer-main{align-items:center;padding-bottom:38px}
+.footer-brand img{width:116px;height:116px;background:transparent;border-radius:0}
+.footer-main>p{font-size:13px;line-height:1.9;color:#65716b}
+.footer-links{color:#40534a;gap:18px;flex-wrap:wrap;max-width:560px}
+.footer-links a{font-size:11px;transition:color .2s}.footer-links a:hover{color:#a1814e}
+.footer-bottom{border-top:1px solid #e8ebe5;color:#7a857e;font-size:10px;padding-top:18px}
+.hero h1{font-size:clamp(58px,6.4vw,88px);line-height:1.06;letter-spacing:-1.9px}
+.hero-content>p,.inner-hero>p{font-size:16px;line-height:1.9}
+.intro h2,.section-heading h2,.get-involved h2{font-size:clamp(40px,4.3vw,58px);line-height:1.16;letter-spacing:-.9px}
+.pillar-card h3,.program-info h3,.inner-section h2{font-size:clamp(24px,2vw,29px);line-height:1.25}
+.pillar-card>p,.program-info>p,.intro-bottom p,.section-heading>p,.inner-section p{font-size:14px;line-height:1.9}
+.eyebrow{font-size:10px;letter-spacing:2.1px}
+.button,.under-link,.text-link{font-size:12px;letter-spacing:.15px}
+.inner-hero h1{font-size:clamp(46px,5.6vw,72px);letter-spacing:-1.2px}
+.inner-section h2{font-size:29px}.inner-section p{font-size:15px}.inner-page-links a{font-size:12px}.inner-aside>p{font-size:22px}
+[dir=rtl] .nav{right:auto;left:6%}
+@media(max-width:900px){.header{height:100px}.brand img{width:84px;height:84px}.footer-main{align-items:flex-start}.footer-links{width:auto;max-width:100%}}
+@media(max-width:650px){.header{height:88px;padding:0 5%}.brand img{width:76px;height:76px}.header-actions{gap:10px}.language-switch{margin:0;padding:8px 11px}.menu-toggle{padding:11px 12px;min-height:44px}.menu-toggle span{font-size:9px}.nav,.inner-nav{top:calc(100% - 1px);left:5%;right:5%;width:auto;padding:12px}.nav.open,.inner-nav.open{display:flex}.nav>a{padding:14px 13px;font-size:13px}.footer{padding:38px 6% 20px}.footer-main{gap:18px;padding-bottom:26px}.footer-brand img{width:104px;height:104px}.footer-main>p{font-size:12px}.footer-links{gap:13px 17px}.footer-links a{font-size:11px}.footer-bottom{font-size:9px}.hero h1{font-size:clamp(48px,12vw,60px)}.hero-content>p,.inner-hero>p{font-size:14px}.intro h2,.section-heading h2{font-size:clamp(36px,9vw,44px)}.pillar-card>p,.program-info>p,.intro-bottom p,.section-heading>p,.inner-section p{font-size:13px}.inner-section h2{font-size:24px}}
