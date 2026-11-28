@@ -85,7 +85,7 @@ const pages={
 export default function Pages(){
  const [open,setOpen]=useState(false);
  const pathRaw=window.location.pathname.startsWith('/Pylo')?window.location.pathname.slice(5):window.location.pathname;
- const path=pathRaw.replace(/\\/+$/,'')||'/';
+ const path=pathRaw.endsWith('/')?pathRaw.slice(0,-1)||'/':pathRaw;
  const d=pages[path]||pages['/about'];
  const ur=new URLSearchParams(window.location.search).get('lang')==='ur';
  const choose=(v)=>ur?v[1]:v[0];
