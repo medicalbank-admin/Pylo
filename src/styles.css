@@ -87,4 +87,4 @@ p{font-size:15px;line-height:1.85;letter-spacing:.005em}
 /* Extra-large organization emblem */
 .header .brand img{width:158px;height:158px;max-width:none;transform:scale(1.06);transform-origin:left center}
 @media(max-width:900px){.header .brand img{width:144px;height:144px}}
-@media(max-width:650px){.header .brand img{width:126px;height:126px}}
+@media(max-width:650px){.header .brand img{width:130px;height:130px}}
