@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { ArrowRight, ArrowUpRight, Menu, X, HeartHandshake, GraduationCap, Users, Mail, ShieldCheck, Globe2, BookOpen } from 'lucide-react';
 
 const logo='/Pylo/2353CEAE-6FA5-4849-A5CD-87667D819D14.png';
@@ -18,6 +18,7 @@ export default function App(){
  const ur=new URLSearchParams(window.location.search).get('lang')==='ur';
  const t=(en,urdu)=>ur?urdu:en;
  const langHref=ur?'/Pylo/':'/Pylo/?lang=ur';
+ useEffect(()=>{document.title=ur?'پائلو | نوجوانوں، خواتین اور کمیونٹیز کو بااختیار بنانا':'PYLO | Empowering Youth, Women & Communities';document.documentElement.lang=ur?'ur':'en';document.documentElement.dir=ur?'rtl':'ltr';const m=document.querySelector('meta[name="description"]');if(m)m.content=ur?'پاکستان میں نوجوانوں کی قیادت، خواتین کی تعلیم اور سماجی خدمات کے لیے ایک ترقی پذیر اقدام۔':'Pakistan Youth Leadership Organization — a developing initiative focused on youth leadership, women’s education, and social services.';},[ur]);
  const close=()=>setOpen(false);
  return <div className="site-shell" lang={ur?'ur':'en'} dir={ur?'rtl':'ltr'}>
   <a className="skip-link" href="#main-content">{t('Skip to content','مواد پر جائیں')}</a>
