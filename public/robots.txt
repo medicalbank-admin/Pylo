@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://medicalbank-admin.github.io/Pylo/sitemap.xml
