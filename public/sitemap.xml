@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://medicalbank-admin.github.io/Pylo/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://medicalbank-admin.github.io/Pylo/about</loc><changefreq>yearly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://medicalbank-admin.github.io/Pylo/programs</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://medicalbank-admin.github.io/Pylo/impact</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://medicalbank-admin.github.io/Pylo/governance</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://medicalbank-admin.github.io/Pylo/news</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://medicalbank-admin.github.io/Pylo/resources</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://medicalbank-admin.github.io/Pylo/events</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://medicalbank-admin.github.io/Pylo/get-involved</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+</urlset>
