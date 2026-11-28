@@ -83,3 +83,8 @@ p{font-size:15px;line-height:1.85;letter-spacing:.005em}
 [dir=rtl] .header .brand img{transform-origin:right center}
 @media(max-width:900px){.header{height:124px}.header .brand img{width:112px;height:112px}}
 @media(max-width:650px){.header{height:108px;padding:0 5%}.header::after{bottom:-19px;height:21px}.header .brand img{width:100px;height:100px}.header .nav,.header .inner-nav{top:calc(100% + 9px)}}
+
+/* Extra-large organization emblem */
+.header .brand img{width:158px;height:158px;max-width:none;transform:scale(1.06);transform-origin:left center}
+@media(max-width:900px){.header .brand img{width:144px;height:144px}}
+@media(max-width:650px){.header .brand img{width:126px;height:126px}}
