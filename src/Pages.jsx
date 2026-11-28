@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { ArrowRight, ArrowUpRight, Menu, X } from 'lucide-react';
 
 const logo='/Pylo/2353CEAE-6FA5-4849-A5CD-87667D819D14.png';
@@ -90,6 +90,7 @@ export default function Pages(){
  const ur=new URLSearchParams(window.location.search).get('lang')==='ur';
  const choose=(v)=>ur?v[1]:v[0];
  const langHref=ur?'/Pylo'+path:'/Pylo'+path+'?lang=ur';
+ useEffect(()=>{const title=choose(d.title);document.title=(ur?title+' | پائلو':'PYLO | '+title);document.documentElement.lang=ur?'ur':'en';document.documentElement.dir=ur?'rtl':'ltr';const meta=document.querySelector('meta[name="description"]');if(meta)meta.content=choose(d.lead);},[path,ur]);
  const close=()=>setOpen(false);
  return <div className="site-shell inner-site" lang={ur?'ur':'en'} dir={ur?'rtl':'ltr'}>
   <a className="skip-link" href="#main-content">{choose(['Skip to content','مواد پر جائیں'])}</a>
